@@ -4,7 +4,8 @@
 
 	const languageNames: Record<string, () => string> = {
 		en: m.lang_en,
-		ru: m.lang_ru
+		ru: m.lang_ru,
+		vi: m.lang_vi
 	};
 
 	function getLanguageName(locale: string): string {
