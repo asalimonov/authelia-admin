@@ -24,7 +24,7 @@
   "add_to_group_success": "Đã thêm người dùng vào nhóm thành công",
   "app_access_denied": "Truy cập bị từ chối: bạn không có quyền truy cập ứng dụng này",
   "app_logout": "Đăng xuất",
-  "app_title": "Bảng điều khiển quản trị Authelia",
+  "app_title": "Authelia Admin",
   "app_user_label": "Người dùng",
   "auth_check_failed": "Kiểm tra phân quyền thất bại",
   "auth_failed": "Xác thực thất bại",
